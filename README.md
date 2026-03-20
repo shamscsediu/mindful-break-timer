@@ -24,7 +24,23 @@ If you prefer to run it on `localhost`:
    ```
 2. Open the provided `localhost` URL in your browser.
 
+## Testing
+
+The project includes a comprehensive unit testing suite using **Jest** and **JSDOM**.
+
+To run the tests:
+1. Ensure you have [Node.js](https://nodejs.org/) installed.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Run the test suite:
+   ```bash
+   npm test
+   ```
+
 ## Customization
 Click the **Settings** (gear icon) in the top-right corner to change the duration of your work and break sessions.
 
 Designed with 💙
+
