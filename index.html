@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mindful Break Timer</title>
+  <meta name="description" content="A simple, elegant mindful break timer to help you focus and take healthy breaks.">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Dynamic animated background -->
+  <div class="blob-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+  
+  <div class="app-container">
+    <header>
+      <h1>Mindful Flow</h1>
+      <button id="settings-btn" class="icon-btn" aria-label="Settings" title="Settings">
+        <i class="fas fa-cog"></i>
+      </button>
+    </header>
+
+    <main>
+      <div class="timer-section">
+        <div class="mode-indicator" id="mode-indicator">
+          <span class="dot"></span> <span id="mode-text">Ready to focus?</span>
+        </div>
+        
+        <div class="timer-display">
+          <svg class="progress-ring" width="280" height="280">
+            <circle class="progress-ring__circle-bg" stroke="rgba(255,255,255,0.06)" stroke-width="8" fill="transparent" r="130" cx="140" cy="140"/>
+            <circle class="progress-ring__circle" id="progress-ring" stroke="var(--primary-color)" stroke-width="8" fill="transparent" r="130" cx="140" cy="140"/>
+          </svg>
+          <div class="time-text" id="time-display">25:00</div>
+        </div>
+
+        <div class="controls">
+          <button id="start-btn" class="primary-btn"><i class="fas fa-play"></i> Start Focus</button>
+          <button id="pause-btn" class="secondary-btn hidden"><i class="fas fa-pause"></i> Pause</button>
+          <button id="reset-btn" class="icon-btn outline" title="Reset Session"><i class="fas fa-undo"></i></button>
+        </div>
+      </div>
+
+      <div class="mindful-suggestion hidden" id="mindful-suggestion">
+        <div class="suggestion-icon"><i class="fas fa-leaf"></i></div>
+        <h3>Time for a Break</h3>
+        <p id="suggestion-text">Take 5 deep breaths.</p>
+        <button id="skip-break-btn" class="text-btn">Skip Break</button>
+      </div>
+      
+      <div class="session-history">
+        <div class="stats-card">
+          <div class="stat-value" id="today-sessions">0</div>
+          <div class="stat-label">Sessions Today</div>
+        </div>
+        <div class="stats-card">
+          <div class="stat-value" id="total-sessions">0</div>
+          <div class="stat-label">Total Sessions</div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Settings Modal -->
+    <div class="modal-overlay hidden" id="settings-modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Timer Settings</h2>
+          <button class="close-btn" id="close-settings" title="Close"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="modal-body">
+          <div class="setting-group">
+            <label>Work Duration</label>
+            <div class="duration-input-group">
+              <div class="input-field">
+                <input type="number" id="work-minutes" min="0" max="120" value="25">
+                <span>min</span>
+              </div>
+              <div class="input-field">
+                <input type="number" id="work-seconds" min="0" max="59" value="0">
+                <span>sec</span>
+              </div>
+            </div>
+          </div>
+          <div class="setting-group">
+            <label>Break Duration</label>
+            <div class="duration-input-group">
+              <div class="input-field">
+                <input type="number" id="break-minutes" min="0" max="60" value="5">
+                <span>min</span>
+              </div>
+              <div class="input-field">
+                <input type="number" id="break-seconds" min="0" max="59" value="0">
+                <span>sec</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button id="save-settings-btn" class="primary-btn">Save Changes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

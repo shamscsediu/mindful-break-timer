@@ -1,0 +1,16 @@
+{
+  "name": "mindful-break-timer",
+  "version": "1.0.0",
+  "description": "A beautiful, fully local web app designed to help you focus and remember to take mindful breaks.",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "jest-environment-jsdom": "^30.3.0"
+  }
+}
