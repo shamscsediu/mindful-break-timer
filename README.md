@@ -8,6 +8,10 @@ A beautiful, fully local web app designed to help you focus and remember to take
 - **Session History**: Tracks your daily and total completed focus sessions locally.
 - **Beautiful UI**: Modern glassmorphism aesthetic built with vanilla CSS and smooth animations.
 - **Privacy First**: Everything runs locally in your browser, and stats are saved only in `localStorage`.
+# Demo
+<img width="821" height="780" alt="Screenshot 2026-03-21 at 5 12 16 AM" src="https://github.com/user-attachments/assets/6b62fe0a-7b25-4f5d-bb30-b9a5f8befea3" />
+
+
 
 ## Setup and Run Instructions
 Because this is built with plain HTML, CSS, and JS, there is no build step or build tool required.
